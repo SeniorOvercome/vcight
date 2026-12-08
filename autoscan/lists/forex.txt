@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Forex pairs for the FX market (Yahoo symbols get "=X" added: EURUSD -> EURUSD=X).
+# Core majors
+EURUSD
+USDJPY
+GBPUSD
+USDCHF
+# Commodity-linked majors
+AUDUSD
+USDCAD
+NZDUSD
